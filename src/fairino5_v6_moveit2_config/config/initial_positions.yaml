@@ -1,0 +1,9 @@
+# Default initial positions for fairino5_v6_robot's ros2_control fake system
+
+initial_positions:
+  j1: -0.3
+  j2: -0.4
+  j3: -0.5
+  j4: -0.6
+  j5: -0.7
+  j6: -0.3
